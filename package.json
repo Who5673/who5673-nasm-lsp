@@ -1,0 +1,47 @@
+{
+  "name": "who5673-nasm-lsp",
+  "description": "Netwide Assembler Language Server Protocol",
+  "main": "out/index.js",
+  "version": "0.0.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Who5673/who5673-nasm-lsp.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "nasm",
+        "path": "./snippets/nasm.json"
+      }
+    ]
+  },
+  "activationEvents": [
+    "onLanguage:nasm"
+  ],
+  "keywords": [
+    "nasm",
+    "Netwide Assembler",
+    "NASM",
+    "plugin",
+    "Assembler",
+    "assembler",
+    "who5673",
+    "lsp",
+    "language server protocol"
+  ],
+  "author": "who5673",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest",
+    "tsnode": "latest"
+  },
+  "dependencies": {
+    "vscode-languageserver": "latest",
+    "vscode-languageserver-textdocument": "latest"
+  }
+}
